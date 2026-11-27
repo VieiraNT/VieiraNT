@@ -1,30 +1,37 @@
-# 👋 Olá! Eu sou o Edemilson.
-<p align="left">
-    <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=F1F1F1&width=440&height=45&lines=Desenvolvedor;4+anos+de+experi%C3%AAncia;Sempre+aprendendo+coisas+novas" alt="Typing SVG" /></a>
-</p>
+<picture>
+  <source media="(max-width: 1023px)" srcset="./assets/capa-compacta.svg">
+  <img src="./assets/capa.svg" width="100%" alt="Edemilson Vieira Junior, Full Stack Developer. Da interface ao código que conecta sistemas.">
+</picture>
 
-🎮 Minha história na programação começou com uma paixão por jogos — e desde então, não parei mais de codar.
+Comecei a programar aos 14 anos porque queria entender como os jogos funcionavam. Hoje, com mais de cinco anos de prática, desenvolvo aplicações web, integro sistemas e automatizo tarefas. Trabalho como desenvolvedor full stack no **Beto Carrero World** e crio soluções sob medida pela **ByteCodes**.
 
-📚 Atualmente tenho 19 anos e programo desde os 14, acumulando 5 anos de experiência prática.
+## Experiência
 
-🚀 Também convido você a visitar meu portfólio: <a href="https://edemilson.dev">edemilson.dev</a> lá você pode ver meus trabalhos, projetos em andamento e mais sobre minha trajetória.
+<picture>
+  <source media="(max-width: 1023px)" srcset="./assets/experiencia-compacta.svg">
+  <img src="./assets/experiencia.svg" width="100%" alt="Beto Carrero World — Full Stack Developer. No parque, desenvolvo software da interface à lógica de aplicação. ByteCodes — Back-end e infraestrutura. Cuido do back-end e da hospedagem dos sites que criamos.">
+</picture>
 
-💻 Aqui no GitHub, você vai encontrar meus projetos, estudos, ideias malucas e um pouco da minha evolução como desenvolvedor.
+## Tecnologias
 
-- Sempre buscando aprender mais, experimentar coisas novas e colaborar com projetos.
+Em uma integração, começo pelo contrato entre os sistemas. Em uma automação, começo pela tarefa que se repete. A escolha da linguagem vem depois.
 
-### 🤖 Linguagens e Tecnologias
+<picture>
+  <source media="(max-width: 1023px)" srcset="./assets/tecnologias-compacta.svg">
+  <img src="./assets/tecnologias.svg" width="100%" alt="Linguagens de programação — Go, C, Python, TypeScript e JavaScript. Front-end — React, Next.js, HTML e CSS. Back-end — Node.js e Prisma ORM. Bancos de dados — PostgreSQL e MySQL. Cloud e ferramentas — AWS, Vercel, Git e GitHub.">
+</picture>
 
+## Atividade no GitHub
 
-<img align="left" alt="Typescript" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-plain.svg" />
-<img align="left" alt="Git" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
-<img align="left" alt="MySQL" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" />
-<img align="left" alt="PostgreSQL" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" />
-<img align="left" alt="React" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" />
-<img align="left" alt="Next" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" />
-<img align="left" alt="NodeJS" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" />
-<img align="left" alt="GitHub" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" />
-<img align="left" alt="Prisma" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/prisma/prisma-original.svg" />
-<img align="left" alt="Vercel" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg" />
-<img align="left" alt="AWS" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" />
-<br />
+<picture>
+  <source media="(max-width: 1023px)" srcset="./assets/atividade-compacta.svg">
+  <img src="./assets/atividade.svg" width="100%" alt="De maio a outubro de 2026, 169 contribuições em 45 dias ativos. Maio 3, junho 7, julho 28, agosto 24, setembro 29 e outubro 78.">
+</picture>
+
+[Ver o calendário de contribuições de @VieiraNT](https://github.com/VieiraNT#year-list-container)
+
+## Contato
+
+[**Conversar no LinkedIn**](https://br.linkedin.com/in/edemilson-vieira-junior-08a63b39b) &nbsp; · &nbsp; [**Conhecer a ByteCodes**](https://bytecodes.com.br/)
+
+<img src="./assets/fecho.svg" width="100%" alt="">
